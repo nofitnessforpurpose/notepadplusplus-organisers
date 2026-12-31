@@ -6,6 +6,11 @@
   1. Open Notepad++ and go to: Language > User Defined Language > Define your language...
   2. Click "Import..." and select this XML file.
   3. Restart Notepad++ (or select "OPL II" from the Language menu).
+
+  Rev 1.0 
+  (c) 2026 NoFitnessForPurpose 
+  Non commercial use only
+
 -->
 <NotepadPlus>
     <UserLang name="OPL II" ext="opl oph" udlVersion="2.1">
