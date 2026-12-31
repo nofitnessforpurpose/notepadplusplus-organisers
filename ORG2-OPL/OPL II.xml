@@ -9,6 +9,10 @@
      - Portable: <Notepad++ Folder>\autoCompletion\
   2. Note: Do NOT place this in %AppData%\Notepad++\ (it only works in the main program folder).
   3. Restart Notepad++ for changes to take effect.
+
+  Rev 1.0 
+  (c) 2026 NoFitnessForPurpose 
+  Non commercial use only
 -->
 <NotepadPlus>
     <AutoComplete language="OPL II">
