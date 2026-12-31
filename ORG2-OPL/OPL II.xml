@@ -1,1 +1,155 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!--
+  Notepad++ Auto-Completion File for OPL II
+  
+  INSTALLATION:
+  1. Copy this file (OPL II.xml) into your Notepad++ installation's autoCompletion folder:
+     - 64-bit Windows: C:\Program Files\Notepad++\autoCompletion\
+     - 32-bit Windows: C:\Program Files (x86)\Notepad++\autoCompletion\
+     - Portable: <Notepad++ Folder>\autoCompletion\
+  2. Note: Do NOT place this in %AppData%\Notepad++\ (it only works in the main program folder).
+  3. Restart Notepad++ for changes to take effect.
+-->
+<NotepadPlus>
+    <AutoComplete language="OPL II">
+        <Environment ignoreCase="yes" startFunc="(" stopFunc=")" paramSeparator="," terminal=":" additionalWordChar="$%" />
+        <KeyWord name="ABS" />
+        <KeyWord name="ACOS" />
+        <KeyWord name="ADDR" />
+        <KeyWord name="AND" />
+        <KeyWord name="APPEND" />
+        <KeyWord name="ASC" />
+        <KeyWord name="ASIN" />
+        <KeyWord name="AT" />
+        <KeyWord name="ATAN" />
+        <KeyWord name="BACK" />
+        <KeyWord name="BEEP" />
+        <KeyWord name="BREAK" />
+        <KeyWord name="CHR$" />
+        <KeyWord name="CLOCK" />
+        <KeyWord name="CLOSE" />
+        <KeyWord name="CLS" />
+        <KeyWord name="CONTINUE" />
+        <KeyWord name="COPY" />
+        <KeyWord name="COPYW" />
+        <KeyWord name="COS" />
+        <KeyWord name="COUNT" />
+        <KeyWord name="CREATE" />
+        <KeyWord name="CURSOR" />
+        <KeyWord name="DATIM$" />
+        <KeyWord name="DAY" />
+        <KeyWord name="DAYNAME$" />
+        <KeyWord name="DAYS" />
+        <KeyWord name="DEG" />
+        <KeyWord name="DELETE" />
+        <KeyWord name="DELETEW" />
+        <KeyWord name="DIR$" />
+        <KeyWord name="DIRW$" />
+        <KeyWord name="DISP" />
+        <KeyWord name="DO" />
+        <KeyWord name="DOW" />
+        <KeyWord name="EDIT" />
+        <KeyWord name="ELSE" />
+        <KeyWord name="ELSEIF" />
+        <KeyWord name="ENDIF" />
+        <KeyWord name="ENDWH" />
+        <KeyWord name="EOF" />
+        <KeyWord name="ERASE" />
+        <KeyWord name="ERR" />
+        <KeyWord name="ERR$" />
+        <KeyWord name="ESCAPE" />
+        <KeyWord name="EXIST" />
+        <KeyWord name="EXP" />
+        <KeyWord name="FIND" />
+        <KeyWord name="FINDW" />
+        <KeyWord name="FIRST" />
+        <KeyWord name="FIX$" />
+        <KeyWord name="FLT" />
+        <KeyWord name="FREE" />
+        <KeyWord name="GEN$" />
+        <KeyWord name="GET" />
+        <KeyWord name="GET$" />
+        <KeyWord name="GLOBAL" />
+        <KeyWord name="GOTO" />
+        <KeyWord name="HEX$" />
+        <KeyWord name="HOUR" />
+        <KeyWord name="IABS" />
+        <KeyWord name="IF" />
+        <KeyWord name="INPUT" />
+        <KeyWord name="INT" />
+        <KeyWord name="INTF" />
+        <KeyWord name="KEY" />
+        <KeyWord name="KEY$" />
+        <KeyWord name="KSTAT" />
+        <KeyWord name="LAST" />
+        <KeyWord name="LEFT$" />
+        <KeyWord name="LEN" />
+        <KeyWord name="LN" />
+        <KeyWord name="LOC" />
+        <KeyWord name="LOCAL" />
+        <KeyWord name="LOG" />
+        <KeyWord name="LOWER$" />
+        <KeyWord name="LPRINT" />
+        <KeyWord name="MAX" />
+        <KeyWord name="MEAN" />
+        <KeyWord name="MENU" />
+        <KeyWord name="MENUN" />
+        <KeyWord name="MID$" />
+        <KeyWord name="MIN" />
+        <KeyWord name="MINUTE" />
+        <KeyWord name="MONTH" />
+        <KeyWord name="MONTH$" />
+        <KeyWord name="NEXT" />
+        <KeyWord name="NOT" />
+        <KeyWord name="NUM$" />
+        <KeyWord name="OFF" />
+        <KeyWord name="ON" />
+        <KeyWord name="ONERR" />
+        <KeyWord name="OPEN" />
+        <KeyWord name="OR" />
+        <KeyWord name="PAUSE" />
+        <KeyWord name="PEEKB" />
+        <KeyWord name="PEEKW" />
+        <KeyWord name="PI" />
+        <KeyWord name="POKEB" />
+        <KeyWord name="POKEW" />
+        <KeyWord name="POS" />
+        <KeyWord name="POSITION" />
+        <KeyWord name="PRINT" />
+        <KeyWord name="RAD" />
+        <KeyWord name="RAISE" />
+        <KeyWord name="RANDOMIZE" />
+        <KeyWord name="RECSIZE" />
+        <KeyWord name="REM" />
+        <KeyWord name="RENAME" />
+        <KeyWord name="REPT$" />
+        <KeyWord name="RETURN" />
+        <KeyWord name="RIGHT$" />
+        <KeyWord name="RND" />
+        <KeyWord name="SCI$" />
+        <KeyWord name="SECOND" />
+        <KeyWord name="SIN" />
+        <KeyWord name="SPACE" />
+        <KeyWord name="SQR" />
+        <KeyWord name="STD" />
+        <KeyWord name="STOP" />
+        <KeyWord name="SUM" />
+        <KeyWord name="TAN" />
+        <KeyWord name="THEN" />
+        <KeyWord name="TRAP" />
+        <KeyWord name="UDG" />
+        <KeyWord name="UNTIL" />
+        <KeyWord name="UPDATE" />
+        <KeyWord name="UPPER$" />
+        <KeyWord name="USE" />
+        <KeyWord name="USR" />
+        <KeyWord name="USR$" />
+        <KeyWord name="VAL" />
+        <KeyWord name="VAR" />
+        <KeyWord name="VIEW" />
+        <KeyWord name="WEEK" />
+        <KeyWord name="WHILE" />
+        <KeyWord name="YEAR" />
+    </AutoComplete>
+</NotepadPlus>
 
